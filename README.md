@@ -12905,3 +12905,9 @@ Nguyen, Duc-Tam (2025). _The Little Book of Linear Algebra_
 ## License
 
 Licensed under **CC BY-NC-SA 4.0**. See [LICENSE](LICENSE) for details.
+
+
+## Contributing
+By submitting a pull request, you agree your contributions are licensed under Apache 2.0.
+## License
+[![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://apache.org/licenses/LICENSE-2.0)
